@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://414eksjjgp10"]
 
-[node name="GameController" type="Node"]
+[node name="GameRoom" type="Node"]
 
 [node name="Background" type="ColorRect" parent="."]
 offset_right = 1125.0
