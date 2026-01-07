@@ -1,0 +1,9 @@
+[gd_scene format=3 uid="uid://414eksjjgp10"]
+
+[node name="GameController" type="Node"]
+
+[node name="Background" type="ColorRect" parent="."]
+offset_right = 1125.0
+offset_bottom = 2436.0
+color = Color(0.28288946, 0.19789383, 0.15106356, 1)
+metadata/_edit_lock_ = true
